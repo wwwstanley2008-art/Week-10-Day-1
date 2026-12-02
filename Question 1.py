@@ -4,4 +4,4 @@ def calculateIntrest():
     time = int(input("Enter time(number of years):"))
     amount = int(input("Enter Amount:"))
 
-    balance = 
+    balance = amount 
